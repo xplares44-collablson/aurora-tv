@@ -1,21 +1,15 @@
-# Aurora TV
+# Aurora TV para Android
 
-Canal privado de atualizações para Android. O código-fonte e a chave de assinatura ficam fora deste canal de distribuição.
+Canal público de distribuição do APK assinado. O código-fonte do aplicativo e a chave de assinatura não são publicados aqui.
 
-## Instalação inicial
+## Instalação e atualização
 
-Baixe o APK da [última versão estável](https://github.com/xplares44-collablson/aurora-tv/releases/latest) e instale sobre a versão anterior. Não desinstale o aplicativo para atualizar.
+[Baixar Aurora TV 3.3](https://github.com/xplares44-collablson/aurora-tv/releases/download/v3.3/AuroraTV-3.3.apk) · [Ver a versão mais recente](https://github.com/xplares44-collablson/aurora-tv/releases/latest)
 
-## Atualizações no aplicativo
+Instale a versão 3.3 sobre a anterior, sem desinstalar. Esta versão substitui o acesso privado da 3.2. Não é necessário criar conta, fazer login nem configurar token. Se você criou um token apenas para a versão anterior, pode revogá-lo nas configurações do GitHub.
 
-1. Em um dispositivo de confiança, abra https://github.com/settings/personal-access-tokens/new na conta proprietária.
-2. Crie um token fine-grained por aparelho, com prazo de validade, apenas para este repositório. Em Repository permissions, escolha Contents com Read-only. Mantenha somente os metadados obrigatórios adicionais.
-3. No Aurora 3.2 ou superior, abra o perfil adulto, selecione Atualizações e Configurar acesso privado. Cole o token diretamente no aplicativo. Não compartilhe o token nem o envie por mensagem.
-4. Após a validação, o Aurora consulta a versão estável ao iniciar, com intervalo mínimo de seis horas após cada consulta bem-sucedida. Para consultar a qualquer momento, use Verificar agora. Uma seta no perfil indica nova versão.
-5. Confirme o download, mantenha o app aberto e confirme a instalação pelo Android. Se necessário, autorize a instalação pelo Aurora. Em um aparelho perdido, revogue o token no GitHub. Remover o acesso pelo app apaga somente a cópia local.
+No perfil adulto, abra **Atualizações → Verificar agora**. A consulta automática ocorre ao abrir o app, com intervalo de seis horas após uma consulta bem-sucedida. Quando houver uma nova versão, uma seta aparecerá no perfil.
 
-O acesso é por aparelho e não exige cadastro de usuário no Aurora. Somente configure em aparelhos de confiança. O token pode ler todo o conteúdo deste repositório. Não armazene segredos aqui.
+Confirme o download e mantenha o Aurora aberto. O app verifica o tamanho, SHA-256, pacote, assinatura e avanço do código de versão antes de abrir o instalador. O Android poderá pedir autorização para instalar pelo Aurora.
 
-## Publicação
-
-Crie uma release estável com tag vMAIOR.MENOR, notas e o anexo AuroraTV-MAIOR.MENOR.apk. Exemplo para a próxima versão — v3.3 e AuroraTV-3.3.apk. Marque como latest. Use o mesmo pacote tv.aurora.cinema, o mesmo certificado e um versionCode maior. O Aurora confere o tamanho, o SHA-256 fornecido pelo GitHub, o pacote, a assinatura e o avanço do código de versão antes de abrir o instalador.
+A consulta depende da disponibilidade pública deste repositório. Se o canal voltar a ser privado, novas versões precisarão ser distribuídas por outro meio.
